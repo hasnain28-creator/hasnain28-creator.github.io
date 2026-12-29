@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hasnain Kharal | AI Engineering Student</title>
+<meta name="description" content="Portfolio of Hasnain Kharal, BS Artificial Intelligence student at Islamia University.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1b0f45;--panel:#2a1a63;--line:#4a3799;--text:#fff;--muted:#c9bfee;--sun:#ffd23f;--coral:#ff5a5f;--mint:#3ee6b0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:400 1rem/1.65 Figtree,system-ui,sans-serif}
+h1,h2,h3,.logo{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.15}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding-top:14px;padding-bottom:14px}
+.logo{font-weight:800;font-size:1.25rem;color:var(--sun)}
+.links{display:flex;gap:18px;flex-wrap:wrap;color:var(--muted)}
+a:hover{color:var(--sun)}
+header{background:var(--coral);color:#1b0f45;padding:80px 0}
+h1{font-size:clamp(3rem,11vw,7.5rem);font-weight:800;letter-spacing:-.03em;line-height:.95}
+header p{max-width:560px;font-size:1.2rem;font-weight:600;margin:22px 0 28px}
+.btn{display:inline-block;border:2px solid transparent;border-radius:8px;padding:11px 20px;font:600 1rem Figtree,sans-serif;background:var(--sun);color:#1b0f45;cursor:pointer}
+.btn:hover{color:#1b0f45;filter:brightness(1.1)}
+.btn.alt{background:#1b0f45;color:#fff}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+section{padding:70px 0 0;scroll-margin-top:50px}
+h2{font-size:2.2rem;margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px}
+.box{background:var(--panel);border-radius:14px;padding:24px}
+.box h3{margin-bottom:8px;color:var(--sun)}
+.box p{color:var(--muted)}
+.tag{display:inline-block;margin-top:14px;font-size:.85rem;font-weight:600;color:var(--mint)}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{border:1px solid var(--line);border-radius:999px;padding:4px 13px}
+.board{display:grid;grid-template-columns:repeat(3,72px);gap:7px;margin:16px 0}
+.board button{height:72px;border:0;border-radius:9px;background:var(--bg);color:var(--sun);font-size:2rem;font-weight:700;cursor:pointer}
+input,textarea{width:100%;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:12px;margin-bottom:12px;font:inherit}
+:focus-visible{outline:3px solid var(--mint);outline-offset:2px}
+footer{margin-top:70px;border-top:1px solid var(--line);padding:26px 0;color:var(--muted);text-align:center}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="logo" href="#top">HASNAIN.AI</a>
+  <div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#games">Games</a><a href="#suggest">Suggestions</a><a href="#contact">Contact</a></div>
+</div></nav>
+
+<header id="top"><div class="wrap">
+  <h1>Hasnain<br>Kharal</h1>
+  <p>BS Artificial Intelligence student at Islamia University, learning to build software that solves real problems.</p>
+  <div class="row">
+    <a class="btn alt" href="#projects">See my projects</a>
+    <a class="btn" href="#contact">Contact me</a>
+  </div>
+</div></header>
+
+<main class="wrap">
+
+<section id="about">
+  <h2>About me</h2>
+  <p style="max-width:680px;color:var(--muted)">I am studying Artificial Intelligence and building my skills one project at a time. I enjoy Python, problem solving and web development, and I am open to internships, teamwork and new ideas.</p>
+</section>
+
+<section id="skills">
+  <h2>Engineering skills</h2>
+  <div class="grid">
+    <div class="box"><h3>Programming</h3><ul class="chips"><li>Python</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Git and GitHub</li></ul></div>
+    <div class="box"><h3>Engineering mindset</h3><ul class="chips"><li>Problem solving</li><li>Debugging</li><li>Logical thinking</li><li>Documentation</li><li>Teamwork</li></ul></div>
+    <div class="box"><h3>Currently learning</h3><ul class="chips"><li>Machine Learning</li><li>Data Analysis</li><li>Deep Learning</li><li>Generative AI</li><li>AI Agents</li></ul></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="box"><h3>Portfolio website</h3><p>This responsive site, built with HTML, CSS and JavaScript and hosted on GitHub Pages.</p><span class="tag">Live</span></div>
+    <div class="box"><h3>Unbeatable Tic-Tac-Toe</h3><p>A game opponent that uses the Minimax search algorithm to choose its moves.</p><span class="tag">Live, play below</span></div>
+    <div class="box"><h3>Mind reader game</h3><p>The computer finds your number using binary search.</p><span class="tag">Live, play below</span></div>
+    <div class="box"><h3>Student score analyzer</h3><p>A Python tool for averages, top marks and pass rates from a CSV file.</p><span class="tag">Planned</span></div>
+    <div class="box"><h3>University FAQ chatbot</h3><p>A chatbot that answers common student questions about courses and admissions.</p><span class="tag">Planned</span></div>
+    <div class="box"><h3>Roman Urdu sentiment analysis</h3><p>A model that tells whether a review is positive or negative.</p><span class="tag">Planned</span></div>
+  </div>
+</section>
+
+<section id="games">
+  <h2>Play against my code</h2>
+  <div class="grid">
+    <div class="box">
+      <h3>Tic-Tac-Toe</h3>
+      <p id="status" aria-live="polite"></p>
+      <div class="board" id="board"></div>
+      <button class="btn" onclick="resetGame()">Play again</button>
+    </div>
+    <div class="box">
+      <h3>Mind reader</h3>
+      <p>Think of a number from 1 to 100. I will find it in 7 guesses or fewer.</p>
+      <p id="guess" aria-live="polite" style="font-size:1.6rem;color:var(--mint);margin:22px 0"></p>
+      <div class="row">
+        <button class="btn" onclick="answer(1)">Mine is higher</button>
+        <button class="btn" onclick="answer(-1)">Mine is lower</button>
+        <button class="btn" onclick="answer(0)">Correct</button>
+        <button class="btn alt" onclick="startGuess()">Restart</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="suggest">
+  <h2>Suggestions</h2>
+  <form class="box" onsubmit="sendSuggestion(event)">
+    <input id="name" placeholder="Your name" aria-label="Your name" required>
+    <textarea id="msg" rows="4" placeholder="Your suggestion or project idea" aria-label="Your suggestion" required></textarea>
+    <button class="btn" type="submit">Send on WhatsApp</button>
+  </form>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="row">
+    <a class="btn" href="mailto:hasnainkhral06@gmail.com">Email me</a>
+    <a class="btn" href="https://wa.me/923148877451" target="_blank" rel="noopener">Chat on WhatsApp</a>
+    <a class="btn" href="https://github.com/hasnain-28creator" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</section>
+</main>
+
+<footer>© 2026 Hasnain Kharal</footer>
+
+<script>
+const wins=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
+const boardEl=document.getElementById('board'),statusEl=document.getElementById('status');
+let cells,over;
+const winner=p=>wins.some(w=>w.every(i=>cells[i]===p));
+function minimax(isBot){
+  if(winner('O'))return 1;
+  if(winner('X'))return -1;
+  if(!cells.includes(''))return 0;
+  const scores=[];
+  cells.forEach((v,i)=>{if(!v){cells[i]=isBot?'O':'X';scores.push(minimax(!isBot));cells[i]='';}});
+  return isBot?Math.max(...scores):Math.min(...scores);
+}
+function botMove(){
+  let best=-2,move;
+  cells.forEach((v,i)=>{if(!v){cells[i]='O';const s=minimax(false);cells[i]='';if(s>best){best=s;move=i;}}});
+  cells[move]='O';
+}
+function finish(){
+  if(winner('X'))statusEl.textContent='You win!';
+  else if(winner('O'))statusEl.textContent='The bot wins. Try again.';
+  else if(!cells.includes(''))statusEl.textContent='It is a draw.';
+  else return false;
+  return over=true;
+}
+function play(i){
+  if(over||cells[i])return;
+  cells[i]='X';
+  if(!finish()){botMove();finish();}
+  draw();
+}
+function draw(){
+  boardEl.innerHTML='';
+  cells.forEach((v,i)=>{const b=document.createElement('button');b.textContent=v;b.setAttribute('aria-label','Square '+(i+1)+' '+v);b.onclick=()=>play(i);boardEl.appendChild(b);});
+}
+function resetGame(){cells=Array(9).fill('');over=false;statusEl.textContent='You are X. Your move.';draw();}
+
+let low,high,mid,done;
+const guessEl=document.getElementById('guess');
+function ask(){mid=Math.floor((low+high)/2);guessEl.textContent='Is it '+mid+'?';}
+function startGuess(){low=1;high=100;done=false;ask();}
+function answer(d){
+  if(done)return;
+  if(d===0){done=true;guessEl.textContent='Got it: '+mid+'!';return;}
+  if(d>0)low=mid+1;else high=mid-1;
+  if(low>high){done=true;guessEl.textContent='Those answers do not match. Restart.';return;}
+  ask();
+}
+
+function sendSuggestion(e){
+  e.preventDefault();
+  const text='Suggestion from '+document.getElementById('name').value+': '+document.getElementById('msg').value;
+  window.open('https://wa.me/923148877451?text='+encodeURIComponent(text),'_blank');
+}
+resetGame();startGuess();
+</script>
+</body>
+</html>
